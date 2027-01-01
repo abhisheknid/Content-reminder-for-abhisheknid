@@ -1,7 +1,7 @@
 {
-  "month": "2026-12",
-  "monthLabel": "December 2026",
-  "updatedOn": "2026-12-01",
+  "month": "2027-01",
+  "monthLabel": "January 2027",
+  "updatedOn": "2027-01-01",
   "intro": "50 ADHD topics with a strong chance of spreading on LinkedIn: specific, relatable, slightly contrarian, and easy to tell as a story. A fresh set is written on the 1st of every month, and no hook from a previous month is reused.",
   "note": "First-person prompts assume lived experience. If it isn't yours, frame it as what you've heard from users (with permission), or pick another prompt. No medical claims and no invented numbers: fill [placeholders] with real ones.",
   "themes": [
@@ -11,63 +11,63 @@
       "prompts": [
         {
           "num": 1,
-          "hook": "My calendar in December is a minefield: [N] parties, [N] deadlines, 0 days that match.",
-          "prompt": "Write about the stacking of year-end deadlines and holiday events, and the one rule you use to decide what actually gets your energy.",
+          "hook": "The first Monday back is when I find out what I agreed to in December.",
+          "prompt": "Write about the gap between what you said yes to before the break and what's actually waiting in January, and the one habit that would have helped.",
           "format": "Text"
         },
         {
           "num": 2,
-          "hook": "“I'll finish it in January” is the most ADHD sentence of December.",
-          "prompt": "Be honest about the projects you push into the new year, and how you decide which ones are genuinely worth carrying over.",
-          "format": "Text"
-        },
-        {
-          "num": 3,
-          "hook": "Out-of-office replies are a task my brain forgets until I'm already out of office.",
-          "prompt": "Share the pre-holiday handoff checklist you use so nothing falls through the cracks.",
+          "hook": "My inbox after the holidays is a to-do list that strangers wrote for me.",
+          "prompt": "Describe your first-hour triage after a long break: what you open first, what you ignore, and what you wish someone had told you earlier.",
           "format": "Screenshot"
         },
         {
+          "num": 3,
+          "hook": "“What are your goals for the year?” is a hard question to answer on the spot.",
+          "prompt": "Write about being asked for big goals in a planning meeting and what you'd prefer to do instead, such as a prep note or a follow-up.",
+          "format": "Text"
+        },
+        {
           "num": 4,
-          "hook": "A study on ADHD and workplace relationships says what many of us already feel: friendships and conflict at work are harder than the work.",
-          "prompt": "Comment on the NDSU workplace-relationships research (link it) and share one thing that made a colleague friendship or conflict easier. No invented numbers.",
+          "hook": "Coverage this year says many Gen Z workers identify as neurodivergent. What should employers actually do with that?",
+          "prompt": "Comment on the news: link the source, summarise it in a line, and share two concrete changes a team could make. Don't quote figures you haven't checked.",
           "format": "Text"
         },
         {
           "num": 5,
-          "hook": "One small business made its workplace neuroinclusive on purpose, and its turnover fell. Here's what they changed.",
-          "prompt": "Summarise the Acas case study on proactive neuroinclusion (link it, quote the figure exactly as published) and list the changes managers can copy.",
-          "format": "Carousel"
+          "hook": "Annual planning meetings reward whoever talks fastest, not whoever thinks best.",
+          "prompt": "Write about how fast group planning can sideline people who need time to process, and one small change, like sending the agenda early, that fixes it.",
+          "format": "Text"
         },
         {
           "num": 6,
-          "hook": "The “quick year-end sync” never is.",
-          "prompt": "Explain how unstructured catch-up meetings in December drain your focus, and what an agenda-first version looks like.",
+          "hook": "I stopped setting a yearly goal at work. I set a theme.",
+          "prompt": "Explain how a single theme can guide many small decisions better than a big target. If you borrow the idea from an article or coach, credit them.",
           "format": "Text"
         },
         {
           "num": 7,
-          "hook": "I've stopped doing a year-in-review from memory. My memory isn't the right tool.",
-          "prompt": "Describe the evidence trail (calendar, sent folder, shipped work) you use to rebuild your year honestly.",
+          "hook": "The first week back is the worst time to expect a reply within the hour.",
+          "prompt": "Write about what makes re-entry hard after a break and a boundary or status message you use to protect that first week.",
           "format": "Text"
         },
         {
           "num": 8,
-          "hook": "Where the holiday lull helps my focus, and where it makes everything worse.",
-          "prompt": "Share the specific kinds of work that suit quiet weeks, and the ones that need structure or they never get done.",
-          "format": "Text"
+          "hook": "Goals written in January and forgotten by March are a process problem, not a people problem.",
+          "prompt": "Describe one lightweight check-in that keeps a goal visible without turning into another meeting.",
+          "format": "Carousel"
         },
         {
           "num": 9,
-          "hook": "Asking for flexibility at work shouldn't need a diagnosis letter.",
-          "prompt": "Argue for accommodations framed around the task, not the label, with one example of how you'd ask.",
-          "format": "Text"
+          "hook": "The 15-minute “re-entry block” I put on my calendar after any long break.",
+          "prompt": "Share exactly what goes in that block: unread messages, a list of open loops, and one first task. Offer a template if you have one.",
+          "format": "Screenshot"
         },
         {
           "num": 10,
-          "hook": "The onboarding doc is where an ADHD-friendly workplace is won or lost.",
-          "prompt": "List what a good first-week plan looks like for a new hire who loses track of unstructured information.",
-          "format": "Carousel"
+          "hook": "Hybrid “office days” only help if they're predictable.",
+          "prompt": "Write about what predictability does for people who lose time to planning, and how a team can make the schedule easier to hold in your head.",
+          "format": "Text"
         }
       ]
     },
@@ -77,62 +77,62 @@
       "prompts": [
         {
           "num": 11,
-          "hook": "“You were diagnosed as an adult, so it can't be real ADHD.”",
-          "prompt": "Respond to the idea that ADHD must be spotted in childhood, using a published statistic about adult diagnosis [cite the CDC figure] or your own story.",
+          "hook": "“Just make it a habit” assumes your brain rewards repetition. Mine rewards novelty.",
+          "prompt": "Write about why repetition can fade for you and what you do when a routine stops being interesting.",
           "format": "Text"
         },
         {
           "num": 12,
-          "hook": "Telehealth didn't make ADHD easier. It made help possible.",
-          "prompt": "Comment on the growing role of telehealth in adult ADHD care (cite the CDC/CHADD summary) and what that does and doesn't solve. No medical claims.",
+          "hook": "Motivation isn't missing in January. It's borrowed, and the loan comes due in February.",
+          "prompt": "Comment on the idea that novelty fuels a fresh start and then fades. Credit any article or clinician you're drawing on, and share how you plan for February.",
           "format": "Text"
         },
         {
           "num": 13,
-          "hook": "New Year's resolutions don't fail because of willpower. They fail because of design.",
-          "prompt": "Reframe resolution failure for people whose motivation is interest-based, and show the smaller version you use.",
+          "hook": "“New year, new me” is a planning fallacy with a hashtag.",
+          "prompt": "Write about why the fresh-start feeling is real but doesn't come with a plan, and what you add to it.",
           "format": "Text"
         },
         {
           "num": 14,
-          "hook": "“Just get more sleep” misses the point when your brain won't switch off at night.",
-          "prompt": "Share a personal view on late-night brains and recent research linking ADHD and sleep trouble (link it). Don't give medical advice.",
+          "hook": "Organised people aren't more disciplined. They just have fewer open loops.",
+          "prompt": "Write about what it feels like to carry [N] open loops and the smallest system you've found for closing them.",
           "format": "Text"
         },
         {
           "num": 15,
-          "hook": "The holiday small-talk trap: “So what do you do all day?”",
-          "prompt": "Write about answering the questions that don't fit a standard job description or schedule, without apologising.",
+          "hook": "“You'd be fine if you tried harder” was the most expensive advice I ever took.",
+          "prompt": "Tell the story of a time effort wasn't the missing ingredient, and what was.",
           "format": "Text"
         },
         {
           "num": 16,
-          "hook": "Being “spontaneous” and being unable to plan are two different things.",
-          "prompt": "Separate chosen spontaneity from the chaos of last-minute everything, with a real example.",
+          "hook": "ADHD doesn't end when school does, or when the career starts.",
+          "prompt": "Write about what people assume changes at adulthood and what actually changes: the demands, not the brain.",
           "format": "Text"
         },
         {
           "num": 17,
-          "hook": "People assume ADHD means I can't concentrate. I can concentrate for [N] hours on the wrong thing.",
-          "prompt": "Explain concentration versus direction with a concrete story of a hyperfocus tangent.",
+          "hook": "“You seem fine today” doesn't mean yesterday wasn't hard.",
+          "prompt": "Write about the cost of coping that nobody sees, and what you'd like colleagues or friends to ask instead.",
           "format": "Text"
         },
         {
           "num": 18,
-          "hook": "A good gift for an ADHD friend isn't a planner.",
-          "prompt": "List the thoughtful, low-pressure gifts that actually help (or just delight) a neurodivergent friend. Keep it kind, not prescriptive.",
-          "format": "Carousel"
-        },
-        {
-          "num": 19,
-          "hook": "Being on time is not a character trait. It's a system.",
-          "prompt": "Make the case that punctuality is built, not innate, and share the one system that works for you.",
+          "hook": "Being good in a crisis isn't proof you don't need systems.",
+          "prompt": "Write about the difference between rising to an emergency and running ordinary days, and why both matter.",
           "format": "Text"
         },
         {
+          "num": 19,
+          "hook": "“Why can't you just…” almost always has a missing step hidden inside it.",
+          "prompt": "Pick one “just” task and break it into the real steps. Show how many there are.",
+          "format": "Carousel"
+        },
+        {
           "num": 20,
-          "hook": "“I'm not good at relaxing” is a symptom, not a personality.",
-          "prompt": "Write about why downtime can feel unsafe or unproductive, and a way you made rest count.",
+          "hook": "Quitting a goal early can be a strategy, not a character flaw.",
+          "prompt": "Write about a goal you dropped on purpose, how you decided, and what you did with the freed-up energy.",
           "format": "Text"
         }
       ]
@@ -143,63 +143,63 @@
       "prompts": [
         {
           "num": 21,
-          "hook": "The holidays are great and exhausting, and both are true.",
-          "prompt": "Describe the sensory and social load of the festive season and the one thing you do to recover.",
+          "hook": "My first week of January is mostly me discovering what December-me put in a drawer.",
+          "prompt": "Write a funny, honest story about something you hid, stacked or promised during the holidays and found again.",
           "format": "Text"
         },
         {
           "num": 22,
-          "hook": "My December to-do list has [N] items. [N] of them are about other people's feelings.",
-          "prompt": "Reflect on the invisible workload of gifts, cards and plans, and how you share it or drop it.",
-          "format": "Text"
+          "hook": "I bought a planner again. Here's what it taught me this time.",
+          "prompt": "Tell the story of your latest planner or app attempt: what you hoped, what lasted, what didn't, and what you learned.",
+          "format": "IRL photo"
         },
         {
           "num": 23,
-          "hook": "I turned up late to [event], and the real story isn't the traffic.",
-          "prompt": "Tell the honest, kind story of a time you ran late, what was actually happening, and what you'd do differently.",
+          "hook": "The fresh-start feeling lasts about [N] days for me. Here's what I do with them.",
+          "prompt": "Describe how you use that early burst of energy: what you start, what you deliberately don't, and what you set up for later.",
           "format": "Text"
         },
         {
           "num": 24,
-          "hook": "A gift I bought [N] weeks early and then hid so well I couldn't find it.",
-          "prompt": "Share a light, self-aware story about a mislaid gift or a missed date, and the fix.",
-          "format": "IRL photo"
+          "hook": "Going back to work after a long break, in three emotions.",
+          "prompt": "Name three feelings you have on day one back and what each one is trying to tell you.",
+          "format": "Text"
         },
         {
           "num": 25,
-          "hook": "What I told my family about ADHD this year, and what I didn't.",
-          "prompt": "Write about a real conversation (or a hard decision not to have one) with family during the holidays.",
+          "hook": "The task I moved to “tomorrow” for [N] weeks, and what finally moved it.",
+          "prompt": "Tell the story of one stubborn task, what made it heavy, and the small thing that broke it open.",
           "format": "Text"
         },
         {
           "num": 26,
-          "hook": "The hardest part of travel days isn't the airport. It's the 40 tiny decisions before it.",
-          "prompt": "Walk through the micro-decisions of packing and leaving, and the checklist you rely on.",
+          "hook": "Getting my body clock back after the holidays is a quiet chaos.",
+          "prompt": "Write about the messy first few days of restarting a routine and the one thing you anchor to first.",
           "format": "Text"
         },
         {
           "num": 27,
-          "hook": "My phone's “Year in Review” knows me better than I'd like.",
-          "prompt": "Respond to year-end recaps (music, photos, screen time) with what they reveal about how your attention actually moved.",
-          "format": "Screenshot"
+          "hook": "My desk on the first day back.",
+          "prompt": "Share a photo of your desk and what it says about how you work. Caption it honestly.",
+          "format": "IRL photo"
         },
         {
           "num": 28,
-          "hook": "I measure my year in things I started. Here's why that's okay.",
-          "prompt": "Reframe a year of unfinished projects as a record of curiosity, with one that surprised you by mattering.",
+          "hook": "What I'm not resolving this year, and why that list is longer.",
+          "prompt": "Write your not-resolving list: the goals you've chosen to leave alone, and what you're doing instead.",
           "format": "Text"
         },
         {
           "num": 29,
-          "hook": "The December version of me needs an earlier bedtime and has never once taken it.",
-          "prompt": "Write honestly about winter routines and sleep, and one tiny change you're testing. Not medical advice.",
+          "hook": "The text I still owe [N] people, and the exact sentence I'll send.",
+          "prompt": "Write about the guilt pile of unanswered messages and the short, kind reply you use to clear it.",
           "format": "Text"
         },
         {
           "num": 30,
-          "hook": "The person who stayed after the party to help me find my keys.",
-          "prompt": "Tell a short story of everyday support from someone who didn't make it a big deal, and what it meant.",
-          "format": "IRL photo"
+          "hook": "A year ago I couldn't [thing]. This January I can, badly, and that counts.",
+          "prompt": "Celebrate one small, imperfect improvement from the past year. Be specific about what “badly” looks like.",
+          "format": "Text"
         }
       ]
     },
@@ -209,62 +209,62 @@
       "prompts": [
         {
           "num": 31,
-          "hook": "My holiday-season system is one shared list and a very strict “no”.",
-          "prompt": "Show the single place you capture year-end commitments and the rule you use to decline new ones.",
+          "hook": "My “January reset” is one hour and three lists, not a new life.",
+          "prompt": "Share the three lists you make (for example: must, could, not now) and how you set the hour aside.",
           "format": "Screenshot"
         },
         {
           "num": 32,
-          "hook": "The gift-list spreadsheet that saved my December.",
-          "prompt": "Share the simple template you use to track who, what, budget and delivery date (blur the names).",
-          "format": "Screenshot"
+          "hook": "One word for the year: how I use a theme to guide a hundred small decisions.",
+          "prompt": "Explain your theme, how you remind yourself of it, and one decision it made easier.",
+          "format": "Carousel"
         },
         {
           "num": 33,
-          "hook": "I asked AI to write my year-end wrap-up. It was confident and wrong in useful ways.",
-          "prompt": "Show where AI summarised your year well and where it missed what mattered, and how you fix it.",
-          "format": "Text"
-        },
-        {
-          "num": 34,
-          "hook": "My “parking lot” note stops new ideas from derailing my week.",
-          "prompt": "Describe how you capture sudden ideas without acting on them, and when you review the list.",
+          "hook": "I asked AI to turn a vague goal into three tiny steps. Here's the prompt.",
+          "prompt": "Share the exact prompt and output, and what you edited. Note that AI can be confidently wrong and what you check for.",
           "format": "Screenshot"
         },
         {
-          "num": 35,
-          "hook": "A 10-minute reset I do before every holiday gathering.",
-          "prompt": "Share a small prep ritual (what you pack, what you plan, how you leave) that makes social events easier.",
+          "num": 34,
+          "hook": "One tiny habit each Monday instead of ten on day one.",
+          "prompt": "Describe the method of adding a single small habit per week, what you started with, and what you'd change. Credit the source if you borrowed it.",
           "format": "Text"
         },
         {
+          "num": 35,
+          "hook": "Make the cue obvious: where my sticky notes actually live.",
+          "prompt": "Show where you put reminders so they can't be missed, and what you learned from the places that failed.",
+          "format": "IRL photo"
+        },
+        {
           "num": 36,
-          "hook": "Calendar colour-coding for brains that don't process dates.",
-          "prompt": "Explain how colours, not times, tell you what kind of day it is, with a screenshot of your week.",
+          "hook": "I keep a “done list” instead of a streak tracker.",
+          "prompt": "Explain why counting what you did works better than counting what you missed, and show an example.",
           "format": "Screenshot"
         },
         {
           "num": 37,
-          "hook": "The tools I'm quitting for the new year.",
-          "prompt": "List what you're dropping (apps, habits, subscriptions) and why fewer tools beat better tools.",
-          "format": "Carousel"
-        },
-        {
-          "num": 38,
-          "hook": "Automate the boring parts of December: bills, reminders, deliveries.",
-          "prompt": "Walk through three automations that protect you from forgotten admin, with real examples.",
+          "hook": "A visible weekly board: what's on it and what's banned from it.",
+          "prompt": "Share your board layout and the one rule that keeps it from turning into another pile.",
           "format": "Infographic"
         },
         {
+          "num": 38,
+          "hook": "A tool audit: the apps I'm deleting because they add one more thing to remember.",
+          "prompt": "List what you cut and the test you used, such as “does this remind me, or do I have to remember it?”.",
+          "format": "Carousel"
+        },
+        {
           "num": 39,
-          "hook": "The 20-minute weekly reset that keeps January from starting at zero.",
-          "prompt": "Describe a tiny weekly review you can actually keep, and what you do when you miss one.",
+          "hook": "I batch admin on one day a month so it stops leaking into every other day.",
+          "prompt": "Describe your admin day: what goes on it, how you protect it, and what you'd do differently.",
           "format": "Text"
         },
         {
           "num": 40,
-          "hook": "My body-doubling playlist for the last working week of the year.",
-          "prompt": "Share how you use co-working, music or a call to push through the dull tasks before the break.",
+          "hook": "My body-doubling setup for the dreaded January paperwork.",
+          "prompt": "Share how you get company while working on boring admin, and what makes it work. Video or photo welcome.",
           "format": "Video"
         }
       ]
@@ -275,68 +275,124 @@
       "prompts": [
         {
           "num": 41,
-          "hook": "What we learned from asking [N] people how they get through the holidays.",
-          "prompt": "Share three honest takeaways from real user conversations (only if you've had them) and how they shape what you build.",
-          "format": "Carousel"
+          "hook": "What early users told us about the first week back after a break. Only share if you have it.",
+          "prompt": "Summarise real feedback you've collected, with permission and no invented numbers, and one thing it changed.",
+          "format": "Text"
         },
         {
           "num": 42,
-          "hook": "Our design rule for December: never make someone feel behind.",
-          "prompt": "Explain how you design for low-energy, high-pressure seasons without guilt or streak-shaming.",
+          "hook": "Why a missed streak shouldn't feel like a failure in our app.",
+          "prompt": "Explain your principle on streaks and shame, and what you do instead when someone returns after a gap. Describe only what's true today.",
           "format": "Text"
         },
         {
           "num": 43,
-          "hook": "The year-end retro we ran as a team, and the one thing we're stopping.",
-          "prompt": "Share an honest team reflection: what worked, what didn't, and one thing you're dropping in the new year.",
-          "format": "Text"
+          "hook": "Our design rule for January: make starting smaller than it feels.",
+          "prompt": "Share how you apply that rule to onboarding and first actions, with one concrete example.",
+          "format": "Carousel"
         },
         {
           "num": 44,
-          "hook": "Why we're not shipping a New Year's resolution feature.",
-          "prompt": "Explain the product reasoning for avoiding all-or-nothing goal-setting, in your own words.",
+          "hook": "How we decide what not to build when everyone wants more features.",
+          "prompt": "Write about your no-list and the criteria you use to say no without losing trust.",
           "format": "Text"
         },
         {
           "num": 45,
-          "hook": "A feature request that sounded small and changed our whole roadmap.",
-          "prompt": "Tell the story of one user request that led to a bigger rethink (only if true).",
+          "hook": "Building in public: what we shipped this month, what we didn't, and what surprised us.",
+          "prompt": "Share a short, honest update. Use real numbers or [placeholders], and only claim what's live.",
           "format": "Text"
         },
         {
           "num": 46,
-          "hook": "Telehealth is making ADHD care more accessible. Here's what that means for how we build.",
-          "prompt": "Connect the access-to-care trend (cite the CDC/CHADD summary) to how a supportive product should fit around care, not replace it.",
+          "hook": "The most useful thing an ADHD app can do in the first 60 seconds.",
+          "prompt": "Make the case for one thing, and describe what you've seen or tested. Say clearly if it's a hypothesis.",
           "format": "Text"
         },
         {
           "num": 47,
-          "hook": "What I've gotten wrong building an ADHD product this year.",
-          "prompt": "Share two or three honest mistakes and what changed because of them.",
+          "hook": "What the fresh-start effect teaches us about onboarding.",
+          "prompt": "Write about how to use early motivation without relying on it, and what you'd design for week three.",
           "format": "Text"
         },
         {
           "num": 48,
-          "hook": "The part of building Dopami nobody warned me about.",
-          "prompt": "Write about one unexpected challenge (emotional, practical or strategic) in building for this community.",
+          "hook": "What I'd ask ADHD coaches about how goals actually get dropped.",
+          "prompt": "List the questions you'd bring to coaches and why. Invite them to comment or get in touch.",
           "format": "Text"
         },
         {
           "num": 49,
-          "hook": "What I'd tell anyone building for neurodivergent users in 2027.",
-          "prompt": "Offer your best 3 practical principles, grounded in what you've actually seen. No guarantees or claims.",
-          "format": "Carousel"
+          "hook": "The feedback that stung this month, and what we changed.",
+          "prompt": "Share one piece of critical feedback (anonymised), how you responded, and what you'd like to know more about.",
+          "format": "Text"
         },
         {
           "num": 50,
-          "hook": "Here's what we're building next, and what we're deliberately leaving out.",
-          "prompt": "Share a short, honest look-ahead of priorities, and invite feedback (only claim what's real).",
+          "hook": "Here's what we're focused on in 2027, and the one thing we're not promising.",
+          "prompt": "Share your priorities and one honest limit. Describe only real plans, and say what's still uncertain.",
           "format": "Text"
         }
       ]
     }
   ],
   "archive": [
+    {
+      "month": "2026-12",
+      "monthLabel": "December 2026",
+      "hooks": [
+        "My calendar in December is a minefield: [N] parties, [N] deadlines, 0 days that match.",
+        "“I'll finish it in January” is the most ADHD sentence of December.",
+        "Out-of-office replies are a task my brain forgets until I'm already out of office.",
+        "A study on ADHD and workplace relationships says what many of us already feel: friendships and conflict at work are harder than the work.",
+        "One small business made its workplace neuroinclusive on purpose, and its turnover fell. Here's what they changed.",
+        "The “quick year-end sync” never is.",
+        "I've stopped doing a year-in-review from memory. My memory isn't the right tool.",
+        "Where the holiday lull helps my focus, and where it makes everything worse.",
+        "Asking for flexibility at work shouldn't need a diagnosis letter.",
+        "The onboarding doc is where an ADHD-friendly workplace is won or lost.",
+        "“You were diagnosed as an adult, so it can't be real ADHD.”",
+        "Telehealth didn't make ADHD easier. It made help possible.",
+        "New Year's resolutions don't fail because of willpower. They fail because of design.",
+        "“Just get more sleep” misses the point when your brain won't switch off at night.",
+        "The holiday small-talk trap: “So what do you do all day?”",
+        "Being “spontaneous” and being unable to plan are two different things.",
+        "People assume ADHD means I can't concentrate. I can concentrate for [N] hours on the wrong thing.",
+        "A good gift for an ADHD friend isn't a planner.",
+        "Being on time is not a character trait. It's a system.",
+        "“I'm not good at relaxing” is a symptom, not a personality.",
+        "The holidays are great and exhausting, and both are true.",
+        "My December to-do list has [N] items. [N] of them are about other people's feelings.",
+        "I turned up late to [event], and the real story isn't the traffic.",
+        "A gift I bought [N] weeks early and then hid so well I couldn't find it.",
+        "What I told my family about ADHD this year, and what I didn't.",
+        "The hardest part of travel days isn't the airport. It's the 40 tiny decisions before it.",
+        "My phone's “Year in Review” knows me better than I'd like.",
+        "I measure my year in things I started. Here's why that's okay.",
+        "The December version of me needs an earlier bedtime and has never once taken it.",
+        "The person who stayed after the party to help me find my keys.",
+        "My holiday-season system is one shared list and a very strict “no”.",
+        "The gift-list spreadsheet that saved my December.",
+        "I asked AI to write my year-end wrap-up. It was confident and wrong in useful ways.",
+        "My “parking lot” note stops new ideas from derailing my week.",
+        "A 10-minute reset I do before every holiday gathering.",
+        "Calendar colour-coding for brains that don't process dates.",
+        "The tools I'm quitting for the new year.",
+        "Automate the boring parts of December: bills, reminders, deliveries.",
+        "The 20-minute weekly reset that keeps January from starting at zero.",
+        "My body-doubling playlist for the last working week of the year.",
+        "What we learned from asking [N] people how they get through the holidays.",
+        "Our design rule for December: never make someone feel behind.",
+        "The year-end retro we ran as a team, and the one thing we're stopping.",
+        "Why we're not shipping a New Year's resolution feature.",
+        "A feature request that sounded small and changed our whole roadmap.",
+        "Telehealth is making ADHD care more accessible. Here's what that means for how we build.",
+        "What I've gotten wrong building an ADHD product this year.",
+        "The part of building Dopami nobody warned me about.",
+        "What I'd tell anyone building for neurodivergent users in 2027.",
+        "Here's what we're building next, and what we're deliberately leaving out."
+      ]
+    },
     {
       "month": "2026-11",
       "monthLabel": "November 2026",
